@@ -1,4 +1,4 @@
-import RoofingEstimator from "../components/RoofingEstimator";
+import RoofingEstimator from "../RoofingEstimator";
 
 export default function Home() {
   return <RoofingEstimator />;
